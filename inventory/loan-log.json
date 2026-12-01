@@ -1,0 +1,59 @@
+{
+  "library": "Riverside Tool Library",
+  "loans": [
+    {
+      "category": "power tools",
+      "loans_2025": 38,
+      "tool": "Cordless drill"
+    },
+    {
+      "category": "cleaning",
+      "loans_2025": 29,
+      "tool": "Carpet cleaner"
+    },
+    {
+      "category": "ladders and access",
+      "loans_2025": 24,
+      "tool": "Extension ladder"
+    },
+    {
+      "category": "power tools",
+      "loans_2025": 21,
+      "tool": "Circular saw"
+    },
+    {
+      "category": "garden tools",
+      "loans_2025": 18,
+      "tool": "Hedge trimmer"
+    },
+    {
+      "category": "cleaning",
+      "loans_2025": 16,
+      "tool": "Pressure washer"
+    },
+    {
+      "category": "power tools",
+      "loans_2025": 12,
+      "tool": "Angle grinder"
+    },
+    {
+      "category": "garden tools",
+      "loans_2025": 11,
+      "tool": "Wheelbarrow"
+    },
+    {
+      "category": "power tools",
+      "loans_2025": 9,
+      "tool": "Tile cutter"
+    },
+    {
+      "category": "garden tools",
+      "loans_2025": 7,
+      "tool": "Post hole digger"
+    }
+  ],
+  "members": 96,
+  "most_borrowed_tool": "Cordless drill",
+  "total_tools": 214,
+  "year": 2025
+}

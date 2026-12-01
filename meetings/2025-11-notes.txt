@@ -1,0 +1,17 @@
+Riverside Tool Library
+Members meeting notes
+November 12, 2025
+
+Present: Maya Chen (coordinator), Tom Okafor, Priya Nair, Sam Whitfield, June Park.
+
+Maya Chen is the coordinator of the Riverside Tool Library. She runs the Saturday desk and keeps the inventory.
+
+Membership: the library has 96 members. Membership costs $25 a year.
+
+Budget: the members approved the 2026 budget of $4,800. Rent is the biggest line at $2,400. The full budget is in budget/budget.csv, and the one-page summary is budget/budget-2026.pdf.
+
+Hours: the library is open Saturdays from 9 in the morning to 1 in the afternoon. Sunday hours start in March 2026.
+
+Tools: the inventory holds 214 tools. The cordless drill was the most borrowed tool in 2025, with 38 loans.
+
+Next meeting: January 14, 2026.
